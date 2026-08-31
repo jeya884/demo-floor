@@ -11,10 +11,10 @@
 // NEVER put the Secret / service-role key here.
 // ============================================
 
-const SUPABASE_URL = "https://YOUR-PROJECT-REF.supabase.co";
+const SUPABASE_URL = "https://suvuzetqggwsmpnluiif.supabase.co";
 
 const SUPABASE_PUBLISHABLE_KEY =
-  "YOUR_SUPABASE_PUBLISHABLE_KEY";
+  "sb_publishable_5BFHZjo1wh1Az9F2x6_MfQ_ubrtDFk8";
 
 window.supabaseClient = null;
 
